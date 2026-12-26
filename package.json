@@ -1,0 +1,12 @@
+{
+    "name": "toasty",
+    "private": true,
+    "description": "Set your Mysa thermostats from the terminal",
+    "type": "module",
+    "bin": {
+        "toasty": "toasty.js"
+    },
+    "author": "Frédéric Harper",
+    "license": "Unlicense",
+    "repository": "github:fharper/toasty"
+}
