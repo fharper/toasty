@@ -28,7 +28,12 @@ Since it's built around my own needs, I may not merge pull requests, especially 
 
 ## Install
 
-Clone this repository, then run this from its folder:
+```sh
+brew trust --formula fharper/tap/toasty
+brew install fharper/tap/toasty
+```
+
+Homebrew installs Node.js with it. To install toasty from source instead, clone this repository, then run this from its folder:
 
 ```sh
 npm install --global .
