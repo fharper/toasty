@@ -20,7 +20,8 @@ const SIGN_IN_TIMEOUT_MS = 300_000;
 const USAGE = `Usage:
   toasty login                 sign in to Mysa in the browser (again every 30 days)
   toasty                       list thermostats
-  toasty set <temp> [name]     set the heat setpoint, in °C`;
+  toasty set <temp> [name]     set the heat setpoint, in °C
+  toasty help                  show this help (also --help, -h)`;
 
 function fail(message) {
     console.error(message);
@@ -271,6 +272,7 @@ try {
     if (command === 'login') await login();
     else if (command === undefined || command === 'list') await list();
     else if (command === 'set') await set(rest[0], rest.slice(1).join(' '));
+    else if (['help', '--help', '-h'].includes(command)) console.log(USAGE);
     else fail(USAGE);
 } catch (error) {
     fail(error.name === 'TimeoutError' ? 'Mysa didn\'t answer within 15 s.' : `Error: ${clean(error.message)}`);

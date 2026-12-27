@@ -64,6 +64,12 @@ toasty set 21.5 office
 - The name ignores case and accents, and part of it is enough when it matches only one thermostat. With a single thermostat, you can leave it out.
 - The temperature takes a dot or a comma. It has to be a value the thermostat accepts; if it isn't, toasty gives you the range.
 
+Show the commands:
+
+```sh
+toasty help
+```
+
 ## Trademarks
 
 Mysa, the Mysa logo, and the Mysa app icon are trademarks of Empowered Homes Inc., used with permission. toasty is not made, endorsed, or certified by Mysa.
