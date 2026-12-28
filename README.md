@@ -70,6 +70,12 @@ Show the commands:
 toasty help
 ```
 
+Show the version:
+
+```sh
+toasty --version
+```
+
 ## Trademarks
 
 Mysa, the Mysa logo, and the Mysa app icon are trademarks of Empowered Homes Inc., used with permission. toasty is not made, endorsed, or certified by Mysa.

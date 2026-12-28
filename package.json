@@ -1,5 +1,6 @@
 {
     "name": "toasty",
+    "version": "1.0.1",
     "private": true,
     "description": "Set your Mysa thermostats from the terminal",
     "type": "module",
