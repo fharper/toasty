@@ -14,6 +14,17 @@ jobs:
       contents: write
     steps:
 
+      - name: Checkout this repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Check the tag matches the app version
+        run: |
+          version=$(jq -r .version package.json)
+          if [ "$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error file=package.json::version is $version, but the tag is $GITHUB_REF_NAME. Set it to $GITHUB_REF_NAME, commit, then tag that commit."
+            exit 1
+          fi
+
       # No asset to build: the Homebrew formula installs from the tag's source archive
       - name: Publish the release
         env:
